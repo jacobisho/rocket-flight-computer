@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+hardware/*-backups/
+hardware/*.kicad_prl
+hardware/fp-info-cache
+hardware/~*.lck
+tools/logs/
+*.jar

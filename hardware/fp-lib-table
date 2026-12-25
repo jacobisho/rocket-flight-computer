@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "rocket_flight_computer")(type "KiCad")(uri "${KIPRJMOD}/rocket_flight_computer.pretty")(options "")(descr ""))
+)
